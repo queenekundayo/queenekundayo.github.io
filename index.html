@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Ekundayo Queen — Data Analyst Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="grid-overlay" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="nav-inner">
+    <span class="nav-brand"> Ekundayo Queen </span>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">DATA ANALYST</p>
+      <h1 class="hero-title">Ekundayo Queen</h1>
+      <p class="hero-sub">Computer Science student building data analysis skills through hands-on projects; clean data, real statistical rigor and business-ready insight. Drawn to finance &amp; fraud analytics with growing interest in operations and supply-chain analytics.</p>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-value">02</span>
+          <span class="stat-label">projects completed</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">Excel · Python · SQL · Power BI</span>
+          <span class="stat-label">core toolkit</span>
+        </div>
+
+      </div>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="https://drive.google.com/file/d/1OXDCw4LyeQEhGpCmzGHfeSsu-A68HRsD/view?usp=drive_link" class="btn btn-ghost">Download Resume</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="section-inner">
+      <p class="cell-ref">A1 — ABOUT</p>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2>Background</h2>
+          <p>I'm a Computer Science student building practical data analysis skills through a structured sequence of hands-on projects ranging from exploratory analysis, hypothesis testing, forecasting, segmentation to dashboarding.This work is purely focused on becoming a strong, business oriented data analyst</p>
+		  <p>I am drawn to financial data and I am growing interest in operations and supply chain analysis.
+        </div>
+        <div class="about-skills">
+          <h3 class="skills-heading">Skills</h3>
+          <div class="skill-chips">
+            <span class="chip">Excel (PivotTables, formulas)</span>
+            <span class="chip">Python (pandas, numpy)</span>
+            <span class="chip">Statistical testing</span>
+            <span class="chip">SQL</span>
+            <span class="chip">Data cleaning</span>
+            <span class="chip">Data visualization</span>
+            <span class="chip">Power BI</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section section-alt">
+    <div class="section-inner">
+      <p class="cell-ref">B1 — PROJECTS</p>
+      <h2 class="section-title">Selected Work</h2>
+
+      <div class="project-card">
+        <div class="project-media">
+          <img src="assets/img/project1_thumb.png" alt="Chart: highest and lowest priced NYC neighborhoods">
+        </div>
+        <div class="project-body">
+          <p class="project-tag">Project 1 · Exploratory Data Analysis</p>
+          <h3>NYC Airbnb Market Analysis</h3>
+          <p>Cleaned and explored 49,081 NYC Airbnb listings in Excel resolving source data integrity issues and correcting for small sample distortion before drawing pricing and demand conclusions across neighborhoods and room types.</p>
+          <ul class="project-points">
+            <li>Diagnosed and resolved a CSV parsing defect affecting 354 rows</li>
+            <li>Applied a minimum listing count threshold of 50 to avoid misleading neighborhood price rankings</li>
+            <li>Identified a demand signal: shared rooms are cheapest yet least booked, consistent with their low (2%) share of total listings</li>
+          </ul>
+          <div class="project-tools">
+            <span>Excel</span><span>PivotTables</span><span>Data Cleaning</span><span>Data Visualization</span>
+          </div>
+          <div class="project-links">
+            <a href="assets/docs/NYC_Airbnb_Exploratory_Analysis.docx" class="link">Read the write-up →</a>
+            <a href="[LINK_TO_GITHUB_REPO]" class="link">View files →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-media">
+          <img src="assets/img/project2_thumb.png" alt="Chart: checkout conversion rate by group">
+        </div>
+        <div class="project-body">
+          <p class="project-tag">Project 2 · A/B Test Analysis</p>
+          <h3>Checkout Redesign A/B Test</h3>
+          <p>Simulated a checkout flow A/B test (2,000 users per group) in Python and ran a two-proportion z-test to evaluate whether an observed conversion lift was statistically defensible or sampling noise then translated the inconclusive result into a clear business recommendation.</p>
+          <ul class="project-points">
+            <li>Correctly selected a two-proportion z-test over a t-test for a binary outcome</li>
+            <li>Observed 9.85% vs. 11.5% conversion (p = 0.091) reported as inconclusive rather than overclaiming a win</li>
+            <li>Recommended extending the test rather than shipping or outrightly discarding the redesign</li>
+          </ul>
+          <div class="project-tools">
+            <span>Python</span><span>pandas</span><span>statsmodels</span><span>Hypothesis Testing</span>
+          </div>
+          <div class="project-links">
+            <a href="assets/docs/AB_Test_Checkout_Redesign.docx" class="link">Read the write-up →</a>
+            <a href="[LINK_TO_GITHUB_REPO]" class="link">View notebook →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card project-card-placeholder">
+        <div class="project-body project-body-placeholder">
+          <p class="project-tag">Project 3 · Coming Soon</p>
+          <h3>Time Series &amp; Forecasting</h3>
+          <p>In progress — trend and seasonality analysis with a forecasting component.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="section-inner">
+      <p class="cell-ref">C1 — CONTACT</p>
+      <h2 class="section-title">Get in Touch</h2>
+      <p class="contact-sub">Open to data analyst roles, supply chain analyst or finance-adjacent analyst roles</p>
+      <div class="contact-links">
+        <a href="mailto:[queenekundayo26@gmail.com]" class="contact-item">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">queenekundayo26@gmail.com</span>
+        </a>
+        <a href="https://github.com/queenekundayo" class="contact-item">
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">github.com/queenekundayo</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>Built by Ekundayo Queen · Updated as new projects are completed</p>
+</footer>
+
+</body>
+</html>
